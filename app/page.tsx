@@ -1,65 +1,72 @@
 import Image from "next/image";
 
-export default function Home() {
+export default function Home(){
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+    <header>
+      <h1>完全未経験でWeb系の仕事に転職するまでのお話</h1>
+      <p>完全未経験からWeb系を目指す学習記録</p>
+      
+    <nav>
+      <ul>
+        <li><a href="index.html" className="current">ホーム</a></li>
+        <li><a href="about.html">自己紹介</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>はじめに</h2>
+      <p>
+        このブログでは、IT関係完全未経験の自分がWeb系の仕事を目指して学んだことを記録していきます。
+      </p>
+    </section>
+
+    <section>
+      <h2>記事一覧</h2>
+
+      <article>
+        <h3>その1: ブログを作り始めました</h3>
+        <p>HTMLとCSSを使って、初めてのブログ制作を始めました。</p>
+        <a href="articles/first.html">続きを読む</a>
+      </article>
+
+      <article>
+        <h3>その2: VS Codeを使ってみた</h3>
+        <p>初めてVS Codeを使って、HTMLファイルを作成しました。</p>
+        <a href="articles/vscode.html">続きを読む</a>
+      </article>
+
+      <article>
+        <h3>その3: CSSで見た目を整えてみた</h3>
+        <p>CSSを使ってブログサイトの見た目を整えました。</p>
+        <a href="articles/css.html">続きを読む</a>
+      </article>
+
+      <article>
+        <h3>その4: GitHubでコードを管理し始めた</h3>
+        <p>GitHubにてこのブログサイトのコード管理をし始めました。</p>
+        <a href="articles/github.html">続きを読む</a>
+      </article>
+
+      <article>
+        <h3>その5: WSL2でLinux環境の構築に挑戦した</h3>
+        <p>WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。</p>
+        <a href="articles/linux.html">続きを読む</a>
+      </article>
+
+      <article>
+        <h3>その6: ディレクトリやファイルの権限について</h3>
+        <p>Ubuntuにおける、ディレクトリやファイルの権限について学びました。</p>
+        <a href="articles/directory.html">続きを読む</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
+  </footer>
+  </>
   );
 }
