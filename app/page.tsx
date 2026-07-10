@@ -1,12 +1,10 @@
-import Image from "next/image";
-
 export default function Home(){
   return (
     <>
     <header>
       <h1>完全未経験でWeb系の仕事に転職するまでのお話</h1>
       <p>完全未経験からWeb系を目指す学習記録</p>
-      
+
     <nav>
       <ul>
         <li><a href="index.html" className="current">ホーム</a></li>
