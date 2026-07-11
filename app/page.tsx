@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home(){
   return (
     <>
@@ -7,8 +9,8 @@ export default function Home(){
 
     <nav>
       <ul>
-        <li><a href="index.html" className="current">ホーム</a></li>
-        <li><a href="about.html">自己紹介</a></li>
+        <li><Link href="/" className="current">ホーム</Link></li>
+        <li><Link href="/about">自己紹介</Link></li>
       </ul>
     </nav>
   </header>
