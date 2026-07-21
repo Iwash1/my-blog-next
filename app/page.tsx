@@ -29,7 +29,7 @@ export default function Home(){
       <article>
         <h3>その1: ブログを作り始めました</h3>
         <p>HTMLとCSSを使って、初めてのブログ制作を始めました。</p>
-        <a href="articles/first.html">続きを読む</a>
+        <Link href="/articles/first">続きを読む</Link>
       </article>
 
       <article>
