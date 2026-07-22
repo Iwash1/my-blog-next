@@ -41,7 +41,7 @@ export default function Home(){
       <article>
         <h3>その3: CSSで見た目を整えてみた</h3>
         <p>CSSを使ってブログサイトの見た目を整えました。</p>
-        <a href="articles/css.html">続きを読む</a>
+        <Link href="/articles/css">続きを読む</Link>
       </article>
 
       <article>
