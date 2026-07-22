@@ -35,7 +35,7 @@ export default function Home(){
       <article>
         <h3>その2: VS Codeを使ってみた</h3>
         <p>初めてVS Codeを使って、HTMLファイルを作成しました。</p>
-        <a href="/articles/vscode">続きを読む</a>
+        <Link href="/articles/vscode">続きを読む</Link>
       </article>
 
       <article>

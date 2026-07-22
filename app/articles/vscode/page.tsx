@@ -49,9 +49,9 @@ export default function VSCodeArticle() {
                     </p>
 
                     <p>
-
-                    </p>
                         これからも少しずつVS Codeに慣れながら、自分のブログサイトを作り育てていきたいです。
+                    </p>
+                        
                     <p>
                         <Link href="/">記事一覧へ戻る</Link>
                     </p>
