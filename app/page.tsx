@@ -47,7 +47,7 @@ export default function Home(){
       <article>
         <h3>その4: GitHubでコードを管理し始めた</h3>
         <p>GitHubにてこのブログサイトのコード管理をし始めました。</p>
-        <a href="articles/github.html">続きを読む</a>
+        <Link href="/articles/github">続きを読む</Link>
       </article>
 
       <article>
