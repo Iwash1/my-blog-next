@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function VSCodeArticle() {
+export default function GithubArticle() {
     return (
         <>
             <header>
