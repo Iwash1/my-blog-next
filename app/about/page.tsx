@@ -52,6 +52,10 @@ export default function About() {
                             まずは自分だけのブログサイトを完成させることが目標です。その後、記事ページを増やしたり、スマホでも見やすいデザインにしたり、少しずつ改善していきたいです。
                         </p>
                     </section>
+
+                    <p>
+                        <Link href="/">記事一覧に戻る</Link>
+                    </p>
                 </article>
             </main>
 

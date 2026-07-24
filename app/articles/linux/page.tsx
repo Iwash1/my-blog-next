@@ -88,7 +88,7 @@ export default function LinuxArticle() {
                     </p>
                         
                     <p>
-                        <Link href="/">記事一覧へ戻る</Link>
+                        <Link href="/">記事一覧に戻る</Link>
                     </p>
                 </article>
             </main>
