@@ -53,13 +53,13 @@ export default function Home(){
       <article>
         <h3>その5: WSL2でLinux環境の構築に挑戦した</h3>
         <p>WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。</p>
-        <a href="articles/linux.html">続きを読む</a>
+        <Link href="/articles/linux">続きを読む</Link>
       </article>
 
       <article>
         <h3>その6: ディレクトリやファイルの権限について</h3>
         <p>Ubuntuにおける、ディレクトリやファイルの権限について学びました。</p>
-        <a href="articles/directory.html">続きを読む</a>
+        <Link href="/articles/directory">続きを読む</Link>
       </article>
     </section>
   </main>
@@ -70,3 +70,4 @@ export default function Home(){
   </>
   );
 }
+
