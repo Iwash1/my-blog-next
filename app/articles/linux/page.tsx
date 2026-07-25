@@ -9,8 +9,12 @@ export default function LinuxArticle() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -44,8 +48,12 @@ export default function LinuxArticle() {
             いきなりですが「今回やったこと」自体はCodex君の力を借りながらすんなりと終えることが出来ました。ですが、そこから一夜明けて一旦ブログサイトの確認をしようとしたところ、対象のファイルにアクセスできない事件が発生。まさかの出来事に焦りましたが、落ち着いて状況を整理しCodex君に助けを求めます。すると、
             <span className="highlight">
               <strong>ext4.vhdxというファイルが存在しない</strong>
-            </span>という結論になりました。これは
-            <strong>「Ubuntuのファイルや設定が入った仮想ハードディスクそのもの（ext4.vhdx）が存在しない」</strong>という意味になります。つまりこれまでにやってきたことが全て無に帰す結果となってしまいました…。
+            </span>
+            という結論になりました。これは
+            <strong>
+              「Ubuntuのファイルや設定が入った仮想ハードディスクそのもの（ext4.vhdx）が存在しない」
+            </strong>
+            という意味になります。つまりこれまでにやってきたことが全て無に帰す結果となってしまいました…。
           </p>
 
           <p>
@@ -65,7 +73,9 @@ export default function LinuxArticle() {
 
           <p>
             結論から言うと、
-            <strong className="highlight">原因は分からなかった</strong>です。素人ながらにイベントビューアや信頼性モニターを確認したところ、問題発覚の時間帯にMicrosoft Store経由で自ら行ったUbuntuアプリの復元・更新が実行されていたことは確認できました。その他にもいろいろと出来る限りで原因特定のために調べてみたのですが、ext4.vhdxが消えた直接の原因は特定できませんでした。
+            <strong className="highlight">原因は分からなかった</strong>
+            です。素人ながらにイベントビューアや信頼性モニターを確認したところ、問題発覚の時間帯にMicrosoft
+            Store経由で自ら行ったUbuntuアプリの復元・更新が実行されていたことは確認できました。その他にもいろいろと出来る限りで原因特定のために調べてみたのですが、ext4.vhdxが消えた直接の原因は特定できませんでした。
           </p>
 
           <p>
@@ -79,7 +89,8 @@ export default function LinuxArticle() {
           </p>
 
           <p>
-            今回は大きな学びが多くあり、これからの学習に向けてとても成長した出来事だったと思います。<br />
+            今回は大きな学びが多くあり、これからの学習に向けてとても成長した出来事だったと思います。
+            <br />
             次回は再構築をした際にエラーが発生してしまったので、それに関しての記事になる予定です。
           </p>
 
@@ -97,6 +108,5 @@ export default function LinuxArticle() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-

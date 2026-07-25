@@ -9,8 +9,14 @@ export default function About() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about" className="current">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about" className="current">
+                自己紹介
+              </Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -63,6 +69,5 @@ export default function About() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-

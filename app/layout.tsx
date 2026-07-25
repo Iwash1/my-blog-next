@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "完全未経験でWeb系の仕事に転職するまでのお話",
-  description: "完全未経験からWeb系の仕事への転職を目指す、イワシの学習記録ブログです。",
+  description:
+    "完全未経験からWeb系の仕事への転職を目指す、イワシの学習記録ブログです。",
 };
 
 export default function RootLayout({

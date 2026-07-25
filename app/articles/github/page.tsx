@@ -9,8 +9,12 @@ export default function GithubArticle() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -19,9 +23,7 @@ export default function GithubArticle() {
         <article>
           <h2>その4: GitHubでコードを管理し始めた</h2>
 
-          <p>
-            今回は、GitHubにてこのブログサイトのコード管理をし始めました。
-          </p>
+          <p>今回は、GitHubにてこのブログサイトのコード管理をし始めました。</p>
 
           <h3>GitHubとは何ぞや？</h3>
 
@@ -56,7 +58,9 @@ export default function GithubArticle() {
             次にGitとは、
             <strong>
               プログラムのソースコードやファイルの変更履歴を記録・追跡する
-              <span className="highlight">「分散型バージョン管理システム」</span>
+              <span className="highlight">
+                「分散型バージョン管理システム」
+              </span>
             </strong>
             のことです。
           </p>
@@ -71,21 +75,29 @@ export default function GithubArticle() {
           </p>
 
           <p>
-            ローカルリポジトリ＝<strong>自分のPC上など、手元で直接作業しているリポジトリ</strong>
+            ローカルリポジトリ＝
+            <strong>自分のPC上など、手元で直接作業しているリポジトリ</strong>
           </p>
 
           <p>
-            リモートリポジトリ＝<strong>GitHubや社内サーバーなど、別の場所に置いてpush / pullでやり取りするリポジトリ</strong>
+            リモートリポジトリ＝
+            <strong>
+              GitHubや社内サーバーなど、別の場所に置いてpush /
+              pullでやり取りするリポジトリ
+            </strong>
           </p>
 
-          <p>
-            となります。
-          </p>
+          <p>となります。</p>
 
           <p>
             なので簡単に言うと、Gitは
-            <strong>ローカル上で、ファイルの変更履歴を記録・管理するための仕組み・ツール</strong>。GitHubは
-            <strong>そのGitリポジトリをインターネット上に置いてバックアップ、共有、共同作業、コード閲覧などができるサービス</strong>
+            <strong>
+              ローカル上で、ファイルの変更履歴を記録・管理するための仕組み・ツール
+            </strong>
+            。GitHubは
+            <strong>
+              そのGitリポジトリをインターネット上に置いてバックアップ、共有、共同作業、コード閲覧などができるサービス
+            </strong>
             ということになります。なので、GitとGitHubは全然違うものなんですね。
           </p>
 
@@ -117,6 +129,5 @@ export default function GithubArticle() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-

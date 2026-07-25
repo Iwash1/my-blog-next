@@ -9,8 +9,12 @@ export default function VSCodeArticle() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -43,7 +47,8 @@ export default function VSCodeArticle() {
           </p>
 
           <p>
-            これからも少しずつVS Codeに慣れながら、自分のブログサイトを作り育てていきたいです。
+            これからも少しずつVS
+            Codeに慣れながら、自分のブログサイトを作り育てていきたいです。
           </p>
 
           <p>
@@ -56,6 +61,5 @@ export default function VSCodeArticle() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-

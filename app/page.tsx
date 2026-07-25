@@ -9,8 +9,14 @@ export default function Home() {
 
         <nav>
           <ul>
-            <li><Link href="/" className="current">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/" className="current">
+                ホーム
+              </Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -52,13 +58,17 @@ export default function Home() {
 
           <article>
             <h3>その5: WSL2でLinux環境の構築に挑戦した</h3>
-            <p>WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。</p>
+            <p>
+              WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。
+            </p>
             <Link href="/articles/linux">続きを読む</Link>
           </article>
 
           <article>
             <h3>その6: ディレクトリやファイルの権限について</h3>
-            <p>Ubuntuにおける、ディレクトリやファイルの権限について学びました。</p>
+            <p>
+              Ubuntuにおける、ディレクトリやファイルの権限について学びました。
+            </p>
             <Link href="/articles/directory">続きを読む</Link>
           </article>
         </section>
@@ -70,4 +80,3 @@ export default function Home() {
     </>
   );
 }
-

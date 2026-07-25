@@ -9,8 +9,12 @@ export default function FirstArticle() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -19,9 +23,7 @@ export default function FirstArticle() {
         <article>
           <h2>その1: ブログを作り始めました</h2>
 
-          <p>
-            2026年6月1日から、自分だけのブログサイトを作り始めました。
-          </p>
+          <p>2026年6月1日から、自分だけのブログサイトを作り始めました。</p>
 
           <p>
             まだHTMLやCSSについて分からないことも多いですが、実際に手を動かしながら、少しずつWeb制作に慣れていきたいと思っています。
@@ -52,6 +54,5 @@ export default function FirstArticle() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-

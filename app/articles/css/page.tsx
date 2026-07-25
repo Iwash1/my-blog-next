@@ -9,8 +9,12 @@ export default function CSSArticle() {
 
         <nav>
           <ul>
-            <li><Link href="/">ホーム</Link></li>
-            <li><Link href="/about">自己紹介</Link></li>
+            <li>
+              <Link href="/">ホーム</Link>
+            </li>
+            <li>
+              <Link href="/about">自己紹介</Link>
+            </li>
           </ul>
         </nav>
       </header>
@@ -19,9 +23,7 @@ export default function CSSArticle() {
         <article>
           <h2>その3: CSSで見た目を整えてみた</h2>
 
-          <p>
-            今回は、CSSを使ってブログサイトの見た目を整えてみたお話です。
-          </p>
+          <p>今回は、CSSを使ってブログサイトの見た目を整えてみたお話です。</p>
 
           <p>
             初めはHTMLとCSSの違いもあまり分かっていませんでしたが、実際に背景色や余白、文字の色などを変えたりしているうちに、CSSはページの見た目を担当するものだと少しずつ分かってきました。
@@ -59,6 +61,5 @@ export default function CSSArticle() {
         <p>&copy; 2026 イワシ「完全未経験でWeb系の仕事に転職するまでのお話」</p>
       </footer>
     </>
-  )
+  );
 }
-
