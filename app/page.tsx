@@ -3,26 +3,8 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <header>
-        <h1>完全未経験でWeb系の仕事に転職するまでのお話</h1>
-        <p>完全未経験からWeb系を目指す学習記録</p>
-
-        <nav>
-          <ul>
-            <li>
-              <Link href="/" className="current">
-                ホーム
-              </Link>
-            </li>
-            <li>
-              <Link href="/about">自己紹介</Link>
-            </li>
-          </ul>
-        </nav>
-      </header>
-
       <main>
-        <section>
+        <section className="home-intro">
           <h2>はじめに</h2>
           <p>
             このブログでは、IT関係完全未経験の自分がWeb系の仕事を目指して学んだことを記録していきます。

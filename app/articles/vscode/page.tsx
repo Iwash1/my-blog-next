@@ -3,22 +3,6 @@ import Link from "next/link";
 export default function VSCodeArticle() {
   return (
     <>
-      <header>
-        <h1>完全未経験でWeb系の仕事に転職するまでのお話</h1>
-        <p>完全未経験からWeb系を目指す学習記録</p>
-
-        <nav>
-          <ul>
-            <li>
-              <Link href="/">ホーム</Link>
-            </li>
-            <li>
-              <Link href="/about">自己紹介</Link>
-            </li>
-          </ul>
-        </nav>
-      </header>
-
       <main>
         <article>
           <h2>その2: VS Codeを使ってみた</h2>
