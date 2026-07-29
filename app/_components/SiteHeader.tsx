@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import ThemeButton from "./ThemeButton";
 
 export default function SiteHeader() {
   const pathname = usePathname();
@@ -15,6 +16,8 @@ export default function SiteHeader() {
       </h1>
 
       <p>完全未経験からWeb系を目指す学習記録</p>
+
+      <ThemeButton />
 
       <nav>
         <ul>
