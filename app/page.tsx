@@ -1,5 +1,40 @@
 import Link from "next/link";
 
+const articles = [
+  {
+    title: "その1: ブログを作り始めました",
+    description: "HTMLとCSSを使って、初めてのブログ制作を始めました。",
+    href: "/articles/first",
+  },
+  {
+    title: "その2: VS Codeを使ってみた",
+    description: "初めてVS Codeを使って、HTMLファイルを作成しました。",
+    href: "/articles/vscode",
+  },
+  {
+    title: "その3: CSSで見た目を整えてみた",
+    description: "CSSを使ってブログサイトの見た目を整えました。",
+    href: "/articles/css",
+  },
+  {
+    title: "その4: GitHubでコードを管理し始めた",
+    description: "GitHubにてこのブログサイトのコード管理をし始めました。",
+    href: "/articles/github",
+  },
+  {
+    title: "その5: WSL2でLinux環境の構築に挑戦した",
+    description:
+      "WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。",
+    href: "/articles/linux",
+  },
+  {
+    title: "その6: ディレクトリやファイルの権限について",
+    description:
+      "Ubuntuにおける、ディレクトリやファイルの権限について学びました。",
+    href: "/articles/directory",
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -14,45 +49,15 @@ export default function Home() {
         <section>
           <h2>記事一覧</h2>
 
-          <article>
-            <h3>その1: ブログを作り始めました</h3>
-            <p>HTMLとCSSを使って、初めてのブログ制作を始めました。</p>
-            <Link href="/articles/first">続きを読む</Link>
-          </article>
-
-          <article>
-            <h3>その2: VS Codeを使ってみた</h3>
-            <p>初めてVS Codeを使って、HTMLファイルを作成しました。</p>
-            <Link href="/articles/vscode">続きを読む</Link>
-          </article>
-
-          <article>
-            <h3>その3: CSSで見た目を整えてみた</h3>
-            <p>CSSを使ってブログサイトの見た目を整えました。</p>
-            <Link href="/articles/css">続きを読む</Link>
-          </article>
-
-          <article>
-            <h3>その4: GitHubでコードを管理し始めた</h3>
-            <p>GitHubにてこのブログサイトのコード管理をし始めました。</p>
-            <Link href="/articles/github">続きを読む</Link>
-          </article>
-
-          <article>
-            <h3>その5: WSL2でLinux環境の構築に挑戦した</h3>
-            <p>
-              WSL2を使ってLinux環境・仮想ローカルサーバーの構築に挑戦しました。
-            </p>
-            <Link href="/articles/linux">続きを読む</Link>
-          </article>
-
-          <article>
-            <h3>その6: ディレクトリやファイルの権限について</h3>
-            <p>
-              Ubuntuにおける、ディレクトリやファイルの権限について学びました。
-            </p>
-            <Link href="/articles/directory">続きを読む</Link>
-          </article>
+          {articles.map((article) => {
+            return (
+              <article key={article.href}>
+                <h3>{article.title}</h3>
+                <p>{article.description}</p>
+                <Link href={article.href}>続きを読む</Link>
+              </article>
+            );
+          })}
         </section>
       </main>
 
