@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
+import ArticleCard from "./ArticleCard";
 
 const articles = [
   {
@@ -74,11 +74,12 @@ export default function ArticleList() {
       ) : (
         filteredArticles.map((article) => {
           return (
-            <article key={article.href}>
-              <h3>{article.title}</h3>
-              <p>{article.description}</p>
-              <Link href={article.href}>続きを読む</Link>
-            </article>
+            <ArticleCard
+              key={article.href}
+              title={article.title}
+              description={article.description}
+              href={article.href}
+            />
           );
         })
       )}
