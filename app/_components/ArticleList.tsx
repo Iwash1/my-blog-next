@@ -39,6 +39,7 @@ const articles = [
 ];
 
 export default function ArticleList() {
+  const [inputText, setInputText] = useState("");
   const [searchText, setSearchText] = useState("");
 
   const keyword = searchText.trim().toLowerCase();
@@ -54,16 +55,23 @@ export default function ArticleList() {
     <section>
       <h2>記事一覧</h2>
 
-      <div className="article-search">
+      <form
+        className="article-search"
+        onSubmit={(event) => {
+          event.preventDefault();
+          setSearchText(inputText);
+        }}
+      >
         <label htmlFor="article-search">記事を検索</label>
         <input
           id="article-search"
           type="search"
-          value={searchText}
-          onChange={(event) => setSearchText(event.target.value)}
+          value={inputText}
+          onChange={(event) => setInputText(event.target.value)}
           placeholder="タイトルや内容で検索"
         />
-      </div>
+        <button type="submit">検索</button>
+      </form>
 
       <p aria-live="polite">
         {filteredArticles.length}件の記事が見つかりました。
