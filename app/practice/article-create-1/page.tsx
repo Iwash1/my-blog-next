@@ -66,7 +66,7 @@ export default function ArticleCreateExample() {
         </div>
 
         <div>
-          <label htmlFor="new-descripton">説明文</label>
+          <label htmlFor="new-description">説明文</label>
           <textarea
             id="new-description"
             value={newDescription}
