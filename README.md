@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ブログサイト（Next.js＋React＋TypeScript・旧版）
 
-## Getting Started
+## 概要
 
-First, run the development server:
+Webフロントエンド開発の学習を目的として制作したブログサイトです。HTML・CSS・JavaScriptで制作したサイトを、Next.js・React・TypeScriptを使用した構成へ移行しました。
+このリポジトリには、Next.jsに移行した時点の学習成果をまとめています。
 
-```bash
+## 使用技術
+
+- TypeScript
+
+- React
+
+- Next.js
+
+- CSS
+
+## 主な実装機能
+
+- 記事検索：タイトルと概要を対象に、入力したキーワードで記事一覧を絞り込みます。
+
+- レスポンシブデザイン：画面幅に応じてレイアウトを調整し、スマートフォンでも表示と動作を確認しました。
+
+- テーマ切り替え：ライト・ダークの選択をブラウザのlocalStorageに保存し、再読み込み後も選んだテーマを反映します。
+
+- Reactの状態管理を学ぶために、練習ページでサンプル記事の追加・編集・削除を実装しました。変更はページを再読み込みすると初期状態に戻ります。
+
+## 制作・学習目的
+
+コンポーネントの分割、状態管理、型定義などの基礎を学ぶために制作しました。
+
+## 開発の進め方と工夫
+
+Codexによる解説やコード生成を活用しながら、処理内容の理解、コードの修正、動作確認を行いました。
+記事一覧の検索処理で、検索ボタンを押したタイミングで結果を更新するため、入力中の文字列と検索に使う文字列を別々に管理しました。
+
+## 起動方法
+
+Node.js 20.9.0 以上が必要です。
+
+```
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+起動後、ブラウザで http://localhost:3000 を開けます。
