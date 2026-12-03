@@ -3,7 +3,11 @@
 ## 概要
 
 Webフロントエンド開発の学習を目的として制作したブログサイトです。HTML・CSS・JavaScriptで制作したサイトを、Next.js・React・TypeScriptを使用した構成へ移行しました。
-このリポジトリには、Next.jsに移行した時点の学習成果をまとめています。
+このリポジトリには、HTMLからNext.jsに移行した時点の学習成果をまとめています。
+
+[移行前のHTML版のリポジトリ](https://github.com/Iwash1/my-blog)
+
+[現在制作中のNext.js版（新版）のリポジトリ](https://github.com/Iwash1/my-blog-freedom)
 
 ## 使用技術
 
